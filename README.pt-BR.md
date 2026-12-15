@@ -36,3 +36,5 @@ O executável sai em `dist/release/AutomationSeed.exe`. Para abrir a interface d
 Usei vários agentes de IA para escrever código, testar e tentar entender o exportador. Houve avanços reais, mas também gastei bastante tempo explicando o contexto de novo, acompanhando testes que se repetiam, gerenciando limites de uso e conferindo melhorias que só funcionavam em alguns carros. A dependência da janela do Automation em primeiro plano atrapalhava até o uso normal do computador. Aos poucos, gerenciar o desenvolvimento passou a ocupar mais tempo do que eu queria dedicar ao experimento.
 
 O [registro técnico](docs/PROJECT.md) conta o que funcionou, o que ficou pela metade e as tentativas abandonadas. Também deixei [exemplos dos prompts](docs/PROMPTS.md) e [os dados que consegui recuperar sobre consumo de tokens](docs/USAGE.md).
+
+O código original do projeto está sob a [licença MIT](LICENSE). Os componentes de terceiros mantêm suas próprias licenças.

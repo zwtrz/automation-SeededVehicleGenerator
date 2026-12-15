@@ -61,3 +61,5 @@ V4 Inspired options are available experimentally through the Python job service.
 - [Selected prompts and how AI was used](docs/PROMPTS.md)
 - [Recorded token usage and cost limits](docs/USAGE.md)
 - [Third-party material](THIRD_PARTY.md)
+
+The original project code is available under the [MIT License](LICENSE). Third-party material retains its own terms.
