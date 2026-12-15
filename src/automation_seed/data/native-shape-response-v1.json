@@ -1,0 +1,77 @@
+{
+  "revision": "native-shape-response-v1",
+  "automation_build": "25030173",
+  "method": "paired native body0 carpaint shell bounds; bounded linear interpolation",
+  "native_mesh_measured": true,
+  "visual_reviewed": false,
+  "profiles": {
+    "776E0B4F463D2F7C747131987509688E": {
+      "profile_sha256": "2724bfa456649f570fe31895f08ed6a6dab870333c964a867f95831044b954af",
+      "body_asset_sha256": "79569e1124d0492860743c91d74c7be70213e73e8f5ca4ac9f9af8f77dd1332c",
+      "mesh_asset_sha256": "f7a12ebd203dca6d8d46569001f4961a2535229d3f4c6a81e9fc02813a2c857d",
+      "source_jobs": [
+        "2174d5f3-bae9-4a38-b2da-75a5c274bba9",
+        "2f31ef26-4bc7-4631-8ae6-adc42daa040c"
+      ],
+      "source_archives": [
+        {
+          "job_id": "2174d5f3-bae9-4a38-b2da-75a5c274bba9",
+          "native_zip_sha256": "6c42a21b8966f323ee039afb48e473e810cb88ed7c81a93b144c0b0c387d8211",
+          "bodymesh_dae_sha256": "069a7abcdc4fae1b4f94046f44e23244ac4b14b40bfe08ee4c5139de3aecbee4",
+          "control_state": "unmorphed",
+          "shell_bounds_cm": {
+            "x_min": -92.805,
+            "x_max": 92.805,
+            "y_min": -228.0,
+            "y_max": 214.143,
+            "z_min": -1.972,
+            "z_max": 152.764
+          }
+        },
+        {
+          "job_id": "2f31ef26-4bc7-4631-8ae6-adc42daa040c",
+          "native_zip_sha256": "577ed45f7c6d63580c2d8c21b68a13235c169cc49dfac5096da26d87a1e9343b",
+          "bodymesh_dae_sha256": "26c163626a3d6ad3285565051a4d7bbc78a6a9916752740d6eb31ba9e504b013",
+          "control_state": {
+            "frontlength": [0.0, -16.0, 0.0],
+            "rearlength": [0.0, 16.0, 0.0],
+            "roofheight": [0.0, 0.0, -5.1]
+          },
+          "shell_bounds_cm": {
+            "x_min": -92.805,
+            "x_max": 92.805,
+            "y_min": -226.244,
+            "y_max": 209.688,
+            "z_min": -1.972,
+            "z_max": 151.644
+          }
+        }
+      ],
+      "controls": {
+        "frontlength": {
+          "axis": 1,
+          "input_delta_cm": -16.0,
+          "measured_shell_delta_cm": -4.455,
+          "valid_input_interval_cm": [-16.0, 0.0]
+        },
+        "rearlength": {
+          "axis": 1,
+          "input_delta_cm": 16.0,
+          "measured_shell_delta_cm": 1.756,
+          "valid_input_interval_cm": [0.0, 16.0]
+        },
+        "roofheight": {
+          "axis": 2,
+          "input_delta_cm": -5.1,
+          "measured_shell_delta_cm": -1.12,
+          "valid_input_interval_cm": [-5.1, 0.0]
+        }
+      },
+      "notes": [
+        "The two exports share the same body UID and build. The response is limited to the direction and interval directly bracketed by these samples.",
+        "No response is inferred for opposite-direction control movement, width, wheelbase, or other body profiles.",
+        "This measures exported native mesh movement; it does not claim visual review or BeamNG runtime validation."
+      ]
+    }
+  }
+}

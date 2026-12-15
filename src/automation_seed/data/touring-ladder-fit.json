@@ -1,0 +1,155 @@
+{
+  "body": "776E0B4F463D2F7C747131987509688E",
+  "asset": "EEB00F9140FD0BEAAF8A98A85FC5EA73",
+  "role": "driver_seat",
+  "pivot": [
+    32.655,
+    -13.035,
+    12.621
+  ],
+  "rows": [],
+  "scaled_rows": [
+    {
+      "scale_x_factor": 0.91,
+      "dx_outward_cm": 9,
+      "dz_up_cm": 1.063,
+      "paired_support": {
+        "driver": {
+          "samples": 20,
+          "supported_samples": 20,
+          "minimum_gap_cm": 0.081,
+          "median_gap_cm": 0.957,
+          "headroom_cm": 67.138,
+          "headroom_samples": 34,
+          "shell_side_clearance_cm": 20.825,
+          "side_samples": 436,
+          "centerline_structure_samples": 0
+        },
+        "passenger": {
+          "samples": 20,
+          "supported_samples": 20,
+          "minimum_gap_cm": 0.081,
+          "median_gap_cm": 0.957,
+          "headroom_cm": 67.139,
+          "headroom_samples": 34,
+          "shell_side_clearance_cm": 20.834,
+          "side_samples": 495,
+          "centerline_structure_samples": 0
+        }
+      },
+      "checked_seat_vertices": 4788,
+      "revision": "seat-scale-v2",
+      "minimum_gap_cm": 0.081,
+      "median_gap_cm": 0.957,
+      "headroom_cm": 67.138,
+      "centerline_structure_samples": 0,
+      "support_coverage": 1.0,
+      "seat_support_samples": 40,
+      "source_evidence": {
+        "job_id": "b247a3af-54f8-4efa-bdb0-164e269b9faa",
+        "attempt_index": 0,
+        "build_id": "25030173",
+        "native_zip_sha256": "5e3b940f13b6e07393f5290da6b2adf9e95f9546c1105bb997da69ca4ed9af6f",
+        "source_pivot_z_cm": 11.884,
+        "geometry_method": "Paired chassis contact and paint-shell clearance on archived ladder chassis. Lift rebased to measured shell pivot. Render pending."
+      }
+    }
+  ],
+  "placements": {
+    "driver_seat": {
+      "position": [
+        -32.655,
+        -13.035,
+        12.621
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.9897,
+        0.9846,
+        1.02
+      ],
+      "asset_uid": "EEB00F9140FD0BEAAF8A98A85FC5EA73",
+      "mirrored": false
+    },
+    "passenger_seat": {
+      "position": [
+        32.655,
+        -13.035,
+        12.621
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.9897,
+        0.9846,
+        1.02
+      ],
+      "asset_uid": "EEB00F9140FD0BEAAF8A98A85FC5EA73",
+      "mirrored": false
+    },
+    "floor": {
+      "position": [
+        0.0,
+        72.22,
+        12.621
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0878,
+        2.2,
+        0.7595
+      ],
+      "asset_uid": "332C69DA4FB0D5DE9629DAABA7AA7350",
+      "mirrored": false
+    },
+    "rear_split_left": {
+      "position": [
+        -41.0,
+        -75.0,
+        13.19
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.64,
+        0.539,
+        0.7962
+      ],
+      "asset_uid": "87A5F55A4AE1D787D92B4187B30483B5",
+      "mirrored": false
+    },
+    "rear_split_right": {
+      "position": [
+        41.0,
+        -75.0,
+        13.19
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.64,
+        0.539,
+        0.7962
+      ],
+      "asset_uid": "87A5F55A4AE1D787D92B4187B30483B5",
+      "mirrored": false
+    }
+  }
+}

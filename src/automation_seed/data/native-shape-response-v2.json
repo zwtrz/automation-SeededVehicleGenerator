@@ -1,0 +1,204 @@
+{
+  "revision": "native-shape-response-v2",
+  "automation_build": "25030173",
+  "coordinate_basis": "primary body0 painted shell and transparent glazing in exported Z-up centimeters",
+  "profiles": {
+    "776E0B4F463D2F7C747131987509688E": {
+      "profile_sha256": "2724bfa456649f570fe31895f08ed6a6dab870333c964a867f95831044b954af",
+      "response_model": "coupled_linear",
+      "axles_y_cm": [
+        132.5,
+        -132.5
+      ],
+      "native_trim_dimensions_mm": [
+        4421.434,
+        1856.095,
+        1550.928,
+        2650.0
+      ],
+      "samples": [
+        {
+          "source_archives": [
+            {
+              "job_id": "2174d5f3-bae9-4a38-b2da-75a5c274bba9",
+              "native_zip_sha256": "6c42a21b8966f323ee039afb48e473e810cb88ed7c81a93b144c0b0c387d8211",
+              "bodymesh_dae_sha256": "069a7abcdc4fae1b4f94046f44e23244ac4b14b40bfe08ee4c5139de3aecbee4",
+              "shell_group": "material_0_m_carpaint_efd09",
+              "glazing_group": "material_1_carwindows_transparent_efd09"
+            }
+          ],
+          "controls_cm": {},
+          "shell_bounds_cm": {
+            "x_min": -92.8048,
+            "x_max": 92.8047,
+            "y_min": -228.0,
+            "y_max": 214.143,
+            "z_min": -1.97233,
+            "z_max": 152.764
+          },
+          "glazing_y_cm": [
+            -129.256,
+            94.6695
+          ]
+        },
+        {
+          "source_archives": [
+            {
+              "job_id": "2f31ef26-4bc7-4631-8ae6-adc42daa040c",
+              "native_zip_sha256": "577ed45f7c6d63580c2d8c21b68a13235c169cc49dfac5096da26d87a1e9343b",
+              "bodymesh_dae_sha256": "26c163626a3d6ad3285565051a4d7bbc78a6a9916752740d6eb31ba9e504b013",
+              "shell_group": "material_0_m_carpaint_8ac68",
+              "glazing_group": "material_1_carwindows_transparent_8ac68"
+            },
+            {
+              "job_id": "ba655dad-d6ac-4d04-93e2-0f5704376e7e",
+              "native_zip_sha256": "047e2409a2786f49baf51785a673277fa942d0d64f6713ade951e684dc959ce0",
+              "bodymesh_dae_sha256": "8c7ddd697ee85d25c163e295224bb22a538f0eb57f349e696a083d0a1653a882",
+              "shell_group": "material_0_m_carpaint_aee09",
+              "glazing_group": "material_1_carwindows_transparent_aee09"
+            }
+          ],
+          "controls_cm": {
+            "roofheight": [
+              0.0,
+              0.0,
+              -5.1
+            ],
+            "frontlength": [
+              0.0,
+              -16.0,
+              0.0
+            ],
+            "rearlength": [
+              0.0,
+              16.0,
+              0.0
+            ]
+          },
+          "shell_bounds_cm": {
+            "x_min": -92.8048,
+            "x_max": 92.8047,
+            "y_min": -226.244,
+            "y_max": 209.688,
+            "z_min": -1.97233,
+            "z_max": 151.644
+          },
+          "glazing_y_cm": [
+            -129.256,
+            94.6695
+          ]
+        }
+      ]
+    },
+    "8EB6711D4FD71FA5F681FF946AD68CA5": {
+      "profile_sha256": "d69290a52924238f703b0ce1ed8934c4a190a9480a697448676b081d09111e8e",
+      "response_model": "exact_state",
+      "axles_y_cm": [
+        112.2,
+        -123.8
+      ],
+      "native_trim_dimensions_mm": [
+        3720.602,
+        1475.0,
+        1325.484,
+        2360.0
+      ],
+      "samples": [
+        {
+          "source_archives": [
+            {
+              "job_id": "d955b325-8457-40bc-a14f-534bb662afe4",
+              "native_zip_sha256": "ab600a97ad3b6edd911baaeb04683f7bbc21ce2ec39872ab8c5b20aaf97d9293",
+              "bodymesh_dae_sha256": "992ad8672204a0bf00ab94f4680685b08aaf7bea7a8b9e1c872aeb97d09cde22",
+              "shell_group": "material_0_m_carpaint_a366b",
+              "glazing_group": "material_3_carwindows_transparent_a366b"
+            },
+            {
+              "job_id": "10119cbf-b655-4855-8a19-0ed51f266b6d",
+              "native_zip_sha256": "1ad2dd0c71f8791b8a0a49f38c10845404da6453074b610ea026e6d86a3d1ae4",
+              "bodymesh_dae_sha256": "741a576d96f814a0aca7f10cc032e81bff6fc85e02d18ae78981141acbca5b07",
+              "shell_group": "material_0_m_carpaint_cd5be",
+              "glazing_group": "material_3_carwindows_transparent_cd5be"
+            },
+            {
+              "job_id": "f6c89979-b09d-4917-a557-644ae8e03cb6",
+              "native_zip_sha256": "02a73a1ce213fb794fc61d8e35008736d584fec99411d468b0f2f8f4909e4414",
+              "bodymesh_dae_sha256": "d40ea68984e65bda30af6091de3648c0c2d7a210ada8824bd00546720f54aadf",
+              "shell_group": "material_0_m_carpaint_f21a6",
+              "glazing_group": "material_3_carwindows_transparent_f21a6"
+            }
+          ],
+          "controls_cm": {
+            "roof_height": [
+              0.0,
+              0.0,
+              15.6
+            ],
+            "rear_length": [
+              0.0,
+              -0.5,
+              0.0
+            ],
+            "front_length": [
+              0.0,
+              0.5,
+              0.0
+            ]
+          },
+          "shell_bounds_cm": {
+            "x_min": -73.75,
+            "x_max": 73.75,
+            "y_min": -184.107,
+            "y_max": 184.232,
+            "z_min": -5.28076,
+            "z_max": 128.062
+          },
+          "glazing_y_cm": [
+            -171.295,
+            102.111
+          ]
+        }
+      ]
+    },
+    "C0EB548447706B18B7A824BC01BFB3A4": {
+      "profile_sha256": "c3d40dbd7093e725c7c16dad87bf87929b302405f8820b7eb6d4572a3d55a561",
+      "response_model": "exact_state",
+      "axles_y_cm": [
+        112.2,
+        -123.8
+      ],
+      "native_trim_dimensions_mm": [
+        3720.602,
+        1475.0,
+        1325.27,
+        2360.0
+      ],
+      "samples": [
+        {
+          "source_archives": [
+            {
+              "job_id": "fb107f6e-8df7-45d2-810f-01958aff6676",
+              "native_zip_sha256": "a16009829a09f2fbd61664e91f290a7c9a1399441dbc1b9d46ffb0ab168887ee",
+              "bodymesh_dae_sha256": "80f9bdb0b4c9357bd6f0b9e85c8f08cd9d139d4c9834b1399d2b366de76501b5",
+              "shell_group": "material_0_m_carpaint_870c9",
+              "glazing_group": "material_3_carwindows_transparent_870c9"
+            }
+          ],
+          "controls_cm": {},
+          "shell_bounds_cm": {
+            "x_min": -73.75,
+            "x_max": 73.75,
+            "y_min": -184.085,
+            "y_max": 184.183,
+            "z_min": -5.28075,
+            "z_max": 127.246
+          },
+          "glazing_y_cm": [
+            -171.273,
+            102.111
+          ]
+        }
+      ]
+    }
+  }
+}

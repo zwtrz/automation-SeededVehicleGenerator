@@ -1,0 +1,119 @@
+{
+  "body": "7FFFF7814194B723A8B7B186391EE374",
+  "asset": "EEB00F9140FD0BEAAF8A98A85FC5EA73",
+  "role": "driver_seat",
+  "pivot": [
+    30.614,
+    17.805,
+    6.507
+  ],
+  "rows": [],
+  "scaled_rows": [
+    {
+      "scale_x_factor": 0.82,
+      "dx_outward_cm": 5,
+      "dz_up_cm": 0.1,
+      "paired_support": {
+        "driver": {
+          "samples": 37,
+          "supported_samples": 37,
+          "minimum_gap_cm": 0.024,
+          "median_gap_cm": 0.1,
+          "headroom_cm": 40.393,
+          "headroom_samples": 34,
+          "shell_side_clearance_cm": 23.927,
+          "side_samples": 550,
+          "centerline_structure_samples": 0
+        },
+        "passenger": {
+          "samples": 37,
+          "supported_samples": 37,
+          "minimum_gap_cm": 0.024,
+          "median_gap_cm": 0.1,
+          "headroom_cm": 40.393,
+          "headroom_samples": 34,
+          "shell_side_clearance_cm": 23.926,
+          "side_samples": 493,
+          "centerline_structure_samples": 0
+        }
+      },
+      "checked_seat_vertices": 4850,
+      "revision": "seat-scale-v2",
+      "minimum_gap_cm": 0.024,
+      "median_gap_cm": 0.1,
+      "support_coverage": 1.0,
+      "headroom_cm": 40.393,
+      "centerline_structure_samples": 0,
+      "seat_support_samples": 74,
+      "source_evidence": {
+        "job_id": "5aed9699-6936-43db-99b8-0dca9f7819f0",
+        "attempt_index": 1,
+        "build_id": "25030173",
+        "vehicle_zip_sha256": "e07fa1bfdbedf6639f5d2f4a1c557107b1f23e6175b98054193bfef0b6332221",
+        "vehicle_car_sha256": "1f617957898407b9fc115a0964594b393b8c6dc1f6f3a7bf5ddd5ba21d3daf5d",
+        "bodymesh_dae_sha256": "73e3ebf19b86da715fa6758e07952d35727f3fb5e59c0e426e6ecf677efd526b",
+        "floor_material": "material_55_m_alcantara_inst1_e3ef9",
+        "geometry_method": "Native floor panel triangles, chassis structure, roof and lateral paint shell samples. Proposed fit only. Door trim and full volume remain unverified."
+      }
+    }
+  ],
+  "placements": {
+    "floor": {
+      "asset_uid": "332C69DA4FB0D5DE9629DAABA7AA7350",
+      "position": [
+        0.0,
+        101.22,
+        6.507
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0178,
+        2.2,
+        0.7595
+      ],
+      "mirrored": false
+    },
+    "driver_seat": {
+      "asset_uid": "EEB00F9140FD0BEAAF8A98A85FC5EA73",
+      "position": [
+        30.614,
+        17.805,
+        6.507
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.9897,
+        0.9846,
+        1.02
+      ],
+      "mirrored": false
+    },
+    "passenger_seat": {
+      "asset_uid": "EEB00F9140FD0BEAAF8A98A85FC5EA73",
+      "position": [
+        -30.614,
+        17.805,
+        6.507
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.9897,
+        0.9846,
+        1.02
+      ],
+      "mirrored": false
+    }
+  }
+}

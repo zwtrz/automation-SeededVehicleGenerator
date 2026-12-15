@@ -1,0 +1,34 @@
+[project]
+name = "automation-seed"
+version = "0.1.0"
+description = "Local seeded vehicle generation for Automation"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.26,<2",
+    "pillow>=11,<13; sys_platform == 'win32'",
+    "pywin32>=311; sys_platform == 'win32'",
+    "winrt-Windows.Globalization>=3; sys_platform == 'win32'",
+    "winrt-Windows.Graphics.Imaging>=3; sys_platform == 'win32'",
+    "winrt-Windows.Media.Ocr>=3; sys_platform == 'win32'",
+    "winrt-Windows.Storage.Streams>=3; sys_platform == 'win32'",
+]
+
+[project.scripts]
+automation-seed = "automation_seed.cli:main"
+automation-seed-mcp = "automation_seed.server:main"
+automation-seed-gui = "automation_seed.gui:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+automation_seed = ["data/*.json"]
+
+[dependency-groups]
+build = [
+    "pyinstaller==6.16.0",
+]

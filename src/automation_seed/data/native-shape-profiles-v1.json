@@ -1,0 +1,854 @@
+{
+  "profiles": {
+    "8EB6711D4FD71FA5F681FF946AD68CA5": {
+      "body_asset": "BodyEditors/Charites_00_Hatchback_5DR_SWB_Preview.uasset",
+      "body_asset_sha256": "23aaa917a09723bbd0eda098a5c4e8ba860e7f8f45baa22f7fe54def34727b05",
+      "body_name": "Charites_00_Hatchback_5DR_SWB_Preview",
+      "body_uexp_sha256": "3364870334663b26767b4aee3fbffc3d9f1c64fcfd03f0e5e455f207f4c8c287",
+      "body_uid": "8EB6711D4FD71FA5F681FF946AD68CA5",
+      "mesh_asset": "BodyEditors/Charites_00_Hatchback_5DR_SWB_Mesh.uasset",
+      "mesh_asset_sha256": "9dcac6df941d9022634148ea5aaac6ab1fea19be3ffaf8b6aabec36c956cbe1c",
+      "mesh_uexp_sha256": "28092822227fc15b5f21fdfa706b8adcd8084dfc0c636676bc961041ea48c489",
+      "ranges": [
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            -75.0,
+            0.0,
+            0.0
+          ],
+          "name": "l_fender_1"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            -75.0,
+            0.0,
+            0.0
+          ],
+          "name": "l_quarter_1"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            -100.0,
+            0.0,
+            0.0
+          ],
+          "name": "l_fender"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            -100.0,
+            0.0,
+            0.0
+          ],
+          "name": "l_quarter"
+        },
+        {
+          "maximum": [
+            0.0,
+            100.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -100.0,
+            0.0
+          ],
+          "name": "front_length"
+        },
+        {
+          "maximum": [
+            0.0,
+            50.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "name": "front_bumper"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "name": "front_bumper_lower"
+        },
+        {
+          "maximum": [
+            0.0,
+            30.0,
+            50.0
+          ],
+          "minimum": [
+            0.0,
+            -50.0,
+            -50.0
+          ],
+          "name": "front_detail_1"
+        },
+        {
+          "maximum": [
+            50.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            -50.0,
+            0.0,
+            0.0
+          ],
+          "name": "l_frontangle"
+        },
+        {
+          "maximum": [
+            50.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "name": "l_frontside1"
+        },
+        {
+          "maximum": [
+            0.0,
+            100.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -100.0,
+            0.0
+          ],
+          "name": "rear_length"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -50.0,
+            0.0
+          ],
+          "name": "rear_bumper"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "name": "rear_bumper_lower"
+        },
+        {
+          "maximum": [
+            0.0,
+            100.0,
+            50.0
+          ],
+          "minimum": [
+            0.0,
+            -100.0,
+            -50.0
+          ],
+          "name": "rear_detail_1"
+        },
+        {
+          "maximum": [
+            50.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            -50.0,
+            0.0,
+            0.0
+          ],
+          "name": "l_rearangle"
+        },
+        {
+          "maximum": [
+            50.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "name": "l_rearside1"
+        },
+        {
+          "maximum": [
+            50.0,
+            0.0,
+            80.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "name": "l_rockerpanel"
+        },
+        {
+          "maximum": [
+            0.0,
+            100.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -100.0,
+            0.0
+          ],
+          "name": "cabin_front"
+        },
+        {
+          "maximum": [
+            0.0,
+            50.0,
+            17.5
+          ],
+          "minimum": [
+            0.0,
+            -50.0,
+            0.0
+          ],
+          "name": "a_pillar_upper"
+        },
+        {
+          "maximum": [
+            0.0,
+            100.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -200.0,
+            0.0
+          ],
+          "name": "b_pillar"
+        },
+        {
+          "maximum": [
+            0.0,
+            30.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -50.0,
+            0.0
+          ],
+          "name": "b_pillar_upper"
+        },
+        {
+          "maximum": [
+            0.0,
+            100.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -100.0,
+            0.0
+          ],
+          "name": "c_pillar"
+        },
+        {
+          "maximum": [
+            0.0,
+            50.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -100.0,
+            0.0
+          ],
+          "name": "c_pillar_lower"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            -100.0
+          ],
+          "name": "roof_height"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "name": "l_fenderheight"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "name": "l_quarterheight"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            -50.0
+          ],
+          "name": "l_sidedetail1"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            -50.0
+          ],
+          "name": "l_sidedetail2"
+        }
+      ],
+      "rest_positions": {
+        "a_pillar_upper": [
+          50.0,
+          62.754675,
+          160.398717
+        ],
+        "b_pillar": [
+          40.000001,
+          -28.305957,
+          151.143803
+        ],
+        "b_pillar_upper": [
+          40.000001,
+          -27.676483,
+          199.130639
+        ],
+        "bed_height": [
+          -0.0,
+          -253.000191,
+          151.452604
+        ],
+        "bone_root": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "c_pillar": [
+          20.0,
+          -108.850094,
+          157.237919
+        ],
+        "c_pillar_lower": [
+          20.0,
+          -120.936179,
+          124.647305
+        ],
+        "cabin_front": [
+          -0.0,
+          76.987451,
+          106.037823
+        ],
+        "cargo_detail": [
+          -10.0,
+          -230.754125,
+          185.763387
+        ],
+        "cargo_height": [
+          -10.0,
+          -230.754115,
+          135.062275
+        ],
+        "d_pillar": [
+          10.0,
+          -178.322059,
+          185.030892
+        ],
+        "front_bumper": [
+          -0.0,
+          246.892519,
+          6.229545
+        ],
+        "front_bumper_lower": [
+          -0.0,
+          259.658109,
+          41.408343
+        ],
+        "front_detail_1": [
+          -0.0,
+          273.343187,
+          61.98476
+        ],
+        "front_length": [
+          -0.0,
+          233.290124,
+          -8.60461
+        ],
+        "l_fender": [
+          -167.312717,
+          122.951124,
+          2.5e-05
+        ],
+        "l_fender_1": [
+          -167.312717,
+          122.951114,
+          50.000019
+        ],
+        "l_fenderheight": [
+          -167.312717,
+          141.311041,
+          24.502822
+        ],
+        "l_frontangle": [
+          -100.387621,
+          252.310405,
+          47.086553
+        ],
+        "l_frontside1": [
+          -137.568212,
+          240.052956,
+          20.051228
+        ],
+        "l_quarter": [
+          -167.312717,
+          -134.282085,
+          -2.7e-05
+        ],
+        "l_quarter_1": [
+          -167.312717,
+          -134.282096,
+          49.999967
+        ],
+        "l_quarterheight": [
+          -167.312717,
+          -120.118729,
+          25.5519
+        ],
+        "l_rearangle": [
+          -100.387621,
+          -273.854163,
+          47.086446
+        ],
+        "l_rearside1": [
+          -137.568212,
+          -258.354687,
+          17.840374
+        ],
+        "l_rockerpanel": [
+          -187.312734,
+          -1.298248,
+          -2.390182
+        ],
+        "l_sidedetail1": [
+          -187.312734,
+          24.930276,
+          59.509174
+        ],
+        "l_sidedetail2": [
+          -187.312734,
+          -58.563978,
+          64.754872
+        ],
+        "l_wheel_well_width": [
+          -90.387619,
+          -245.445295,
+          114.504776
+        ],
+        "r_fender": [
+          167.312717,
+          122.951124,
+          2.5e-05
+        ],
+        "r_fender_1": [
+          167.312717,
+          122.951114,
+          50.000019
+        ],
+        "r_fenderheight": [
+          167.312717,
+          141.311041,
+          24.502822
+        ],
+        "r_frontangle": [
+          100.387621,
+          252.310405,
+          47.086553
+        ],
+        "r_frontside1": [
+          137.568212,
+          240.052956,
+          20.051228
+        ],
+        "r_quarter": [
+          167.312717,
+          -134.282085,
+          -2.7e-05
+        ],
+        "r_quarter_1": [
+          167.312717,
+          -134.282096,
+          49.999967
+        ],
+        "r_quarterheight": [
+          167.312717,
+          -120.118729,
+          25.5519
+        ],
+        "r_rearangle": [
+          100.387621,
+          -273.854163,
+          47.086446
+        ],
+        "r_rearside1": [
+          137.568212,
+          -258.354687,
+          17.840374
+        ],
+        "r_rockerpanel": [
+          187.312734,
+          -1.298248,
+          -2.390182
+        ],
+        "r_sidedetail1": [
+          187.312734,
+          24.930276,
+          59.509174
+        ],
+        "r_sidedetail2": [
+          187.312734,
+          -58.563978,
+          64.754872
+        ],
+        "r_wheel_well_width": [
+          90.387619,
+          -245.445295,
+          114.504776
+        ],
+        "rear_bumper": [
+          -0.0,
+          -267.285201,
+          11.977402
+        ],
+        "rear_bumper_lower": [
+          -0.0,
+          -286.056161,
+          37.871024
+        ],
+        "rear_detail_1": [
+          -0.0,
+          -296.989896,
+          53.141623
+        ],
+        "rear_length": [
+          -0.0,
+          -252.214736,
+          -8.604709
+        ],
+        "roof_height": [
+          0.0,
+          26.776653,
+          151.355041
+        ]
+      },
+      "source": "Automation build 25030173 native BodyVariant BoneConstraints and SkeletalMesh RefSkeleton"
+    },
+    "B34CCAAC4EC58AD32E5E70B3BAA7D6B1": {
+      "body_asset": "BodyEditors/Thumbnails/BodyEditor_50sMaffcSaloonMed_Cab/BodyEditor_52_SaloonMed_Cab_Preview.uasset",
+      "body_asset_sha256": "7ad20f7ba81424f383f0eb4b68e1ffd27bcee0946b5a971aee18139a76dd5226",
+      "body_name": "BodyEditor_52_SaloonMed_Cab_Preview",
+      "body_uexp_sha256": "1f3e5d9cc88ac642f412ecba5287c1002666d33f934a368498f59f4eed83ee3c",
+      "body_uid": "B34CCAAC4EC58AD32E5E70B3BAA7D6B1",
+      "mesh_asset": "BodyEditors/52_SaloonMed_Cab.uasset",
+      "mesh_asset_sha256": "855d53587d10873bac63d54088707eb3215fb8bc79e4d54a0b2967b3215ed3e1",
+      "mesh_uexp_sha256": "6c04826105d4e6f3d5a95dd1961630071a90a98b7dcdb6bb1c9f31e2dc969a00",
+      "ranges": [
+        {
+          "maximum": [
+            0.0,
+            26.557235717773438,
+            0.0
+          ],
+          "minimum": [
+            -0.0010223388671875,
+            -45.0,
+            0.0
+          ],
+          "name": "a-pillar-bottom"
+        },
+        {
+          "maximum": [
+            0.00074005126953125,
+            64.55207824707031,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -35.14704132080078,
+            0.0
+          ],
+          "name": "b-pillar"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            -40.0,
+            0.0,
+            0.0
+          ],
+          "name": "front-arch"
+        },
+        {
+          "maximum": [
+            0.0001983642578125,
+            84.76837158203125,
+            0.0
+          ],
+          "minimum": [
+            -4.57763671875e-05,
+            -9.481613159179688,
+            -0.0001678466796875
+          ],
+          "name": "front-end"
+        },
+        {
+          "maximum": [
+            0.0,
+            9.942253112792969,
+            0.0
+          ],
+          "minimum": [
+            -0.00067138671875,
+            -11.074234008789062,
+            0.0
+          ],
+          "name": "mirror"
+        },
+        {
+          "maximum": [
+            0.0,
+            26.997039794921875,
+            0.0
+          ],
+          "minimum": [
+            -3.0517578125e-05,
+            -18.978439331054688,
+            0.0
+          ],
+          "name": "nose"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            -40.0,
+            0.0,
+            0.0
+          ],
+          "name": "rear-arch"
+        },
+        {
+          "maximum": [
+            0.0,
+            10.441482543945312,
+            0.0
+          ],
+          "minimum": [
+            -4.57763671875e-05,
+            -83.76145935058594,
+            0.0
+          ],
+          "name": "rear-end"
+        },
+        {
+          "maximum": [
+            0.0,
+            15.163909912109375,
+            0.0
+          ],
+          "minimum": [
+            -4.57763671875e-05,
+            -73.58030700683594,
+            0.0
+          ],
+          "name": "rear-pillar-bottom"
+        },
+        {
+          "maximum": [
+            0.0,
+            60.108551025390625,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -59.99998474121094,
+            0.0
+          ],
+          "name": "rear-pillar-top"
+        },
+        {
+          "maximum": [
+            0.0004119873046875,
+            0.0,
+            18.358848571777344
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            -30.0
+          ],
+          "name": "wing"
+        }
+      ],
+      "rest_positions": {
+        "a-pillar-bottom": [
+          -20.000004,
+          53.000002,
+          145.206571
+        ],
+        "b-pillar": [
+          -20.000004,
+          -47.0,
+          145.206998
+        ],
+        "bone-root": [
+          -26.211916,
+          -11.252161,
+          -29.361717
+        ],
+        "front-arch": [
+          -10.000004,
+          112.999998,
+          4.000002
+        ],
+        "front-arch-opposite": [
+          15.354635,
+          113.000052,
+          4.000006
+        ],
+        "front-end": [
+          -20.000004,
+          213.000008,
+          9.000002
+        ],
+        "mirror": [
+          -20.000004,
+          83.0,
+          105.206573
+        ],
+        "nose": [
+          -20.000004,
+          213.000008,
+          44.000003
+        ],
+        "rear-arch": [
+          -20.000004,
+          -122.000011,
+          4.000002
+        ],
+        "rear-arch-opposite": [
+          20.722841,
+          -122.000087,
+          4.000006
+        ],
+        "rear-end": [
+          -20.000004,
+          -237.000011,
+          4.000002
+        ],
+        "rear-pillar-bottom": [
+          -20.000004,
+          -237.000011,
+          84.000001
+        ],
+        "rear-pillar-top": [
+          -20.000004,
+          -237.000011,
+          133.999998
+        ],
+        "wing": [
+          -20.000004,
+          152.999996,
+          104.0
+        ]
+      },
+      "source": "Automation build 25030173 native BodyVariant BoneConstraints and SkeletalMesh RefSkeleton"
+    }
+  },
+  "revision": "native-shape-v1",
+  "schema": 1,
+  "source_build": "25030173"
+}

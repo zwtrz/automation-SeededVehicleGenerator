@@ -1,0 +1,1320 @@
+{
+  "profiles": {
+    "48E4DE0741019A6378AA5DA7A908DD4C": {
+      "body_asset": "BodyEditors/JD_60s_Coupe_01_260_2S_PD.uasset",
+      "body_asset_sha256": "bcccfc44ef7545e515c3df575cfe0130cce0a47b7d8800b837950635f7a3b5f7",
+      "body_name": "JD_60s_Coupe_01_260_2S_PD",
+      "body_uexp_sha256": "2aaf991a3e1cf256d1722cacf185fc65cf148960144877a3a6544abdbf6a98f7",
+      "body_uid": "48E4DE0741019A6378AA5DA7A908DD4C",
+      "mesh_asset": "BodyEditors/JD_60s_Coupe_01_260_2S.uasset",
+      "mesh_asset_sha256": "a7759c431b07217995e1779d5a86d04d20ea01da96806a2e8ab87528f758f089",
+      "mesh_uexp_sha256": "e4f38d2a55a885284261f7842981b4a171679356178aacd47962b41540a6ecc8",
+      "ranges": [
+        {
+          "maximum": [
+            0.0014190673828125,
+            87.9027099609375,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "name": "frontlength"
+        },
+        {
+          "maximum": [
+            0.0,
+            138.32545471191406,
+            0.0
+          ],
+          "minimum": [
+            -3.0517578125e-05,
+            -136.88479614257812,
+            0.0
+          ],
+          "name": "rearlength"
+        }
+      ],
+      "rest_positions": {
+        "apillar": [
+          -141.057324,
+          77.011028,
+          1.6e-05
+        ],
+        "apillarupper": [
+          -141.057324,
+          48.910576,
+          61.518732
+        ],
+        "bootslant": [
+          -35.580933,
+          -239.502425,
+          106.739687
+        ],
+        "bpillar": [
+          -141.057324,
+          -47.898163,
+          34.412266
+        ],
+        "cpillaradjustment": [
+          -6.25186,
+          -200.411947,
+          146.701231
+        ],
+        "cpillarlower": [
+          -6.25186,
+          -200.411932,
+          71.513652
+        ],
+        "cpillarupper": [
+          -6.25186,
+          -200.411939,
+          106.739695
+        ],
+        "frontangle": [
+          -34.449732,
+          280.16859,
+          37.971037
+        ],
+        "frontdetail1": [
+          0.0,
+          280.16859,
+          37.913718
+        ],
+        "frontlength": [
+          0.0,
+          280.168598,
+          5.7e-05
+        ],
+        "l_fenderlip": [
+          141.057324,
+          156.012866,
+          -9.677038
+        ],
+        "l_frontangle": [
+          88.707298,
+          280.16858,
+          86.957275
+        ],
+        "l_quarterlip": [
+          141.057324,
+          -102.143334,
+          -9.67709
+        ],
+        "l_rearside1": [
+          84.662175,
+          -239.502425,
+          106.739687
+        ],
+        "l_sidedetail1": [
+          141.057324,
+          -64.008452,
+          72.256669
+        ],
+        "l_sidedetail2": [
+          141.057324,
+          -117.998876,
+          72.256658
+        ],
+        "r_fenderlip": [
+          -141.057324,
+          156.012866,
+          -9.677038
+        ],
+        "r_frontangle": [
+          -88.707298,
+          280.16858,
+          86.957275
+        ],
+        "r_quarterlip": [
+          -141.057324,
+          -102.143334,
+          -9.67709
+        ],
+        "r_rearside1": [
+          -84.662175,
+          -239.502425,
+          106.739687
+        ],
+        "r_sidedetail1": [
+          -141.057324,
+          -64.008452,
+          72.256669
+        ],
+        "r_sidedetail2": [
+          -141.057324,
+          -117.998876,
+          72.256658
+        ],
+        "reardetail1": [
+          -29.787195,
+          -285.351674,
+          1.053192
+        ],
+        "rearlength": [
+          -6.25186,
+          -285.351674,
+          1.053192
+        ],
+        "root": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "source": "Automation build 25030173 native BodyVariant BoneConstraints and SkeletalMesh RefSkeleton"
+    },
+    "776E0B4F463D2F7C747131987509688E": {
+      "body_asset": "BodyEditors/48_us_sedan_5door_S_cpp.uasset",
+      "body_asset_sha256": "79569e1124d0492860743c91d74c7be70213e73e8f5ca4ac9f9af8f77dd1332c",
+      "body_name": "48_us_sedan_5door_S_cpp",
+      "body_uexp_sha256": "35b77965ae8d6e871c1c07964a393f89404383c62b92eb0b2fc2bfe8ec879c34",
+      "body_uid": "776E0B4F463D2F7C747131987509688E",
+      "mesh_asset": "BodyEditors/48_us_sedan_5door_S.uasset",
+      "mesh_asset_sha256": "f7a12ebd203dca6d8d46569001f4961a2535229d3f4c6a81e9fc02813a2c857d",
+      "mesh_uexp_sha256": "c224126622acaf096005895bd100f9ae6d1648dcc0e021febab3b3389c4d6a42",
+      "ranges": [
+        {
+          "maximum": [
+            0.0,
+            50.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -30.0,
+            0.0
+          ],
+          "name": "frontlength"
+        },
+        {
+          "maximum": [
+            0.0,
+            85.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -60.0,
+            0.0
+          ],
+          "name": "rearlength"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            16.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            -16.0
+          ],
+          "name": "roofheight"
+        }
+      ],
+      "rest_positions": {
+        "apillar": [
+          -0.0,
+          57.854094,
+          201.76687
+        ],
+        "apillarshape": [
+          -0.0,
+          112.508009,
+          201.766905
+        ],
+        "apillarupper": [
+          -0.0,
+          84.982285,
+          201.766876
+        ],
+        "bedheight": [
+          -0.0,
+          -383.227389,
+          201.766876
+        ],
+        "beltline": [
+          -0.0,
+          -62.309187,
+          201.766917
+        ],
+        "bone-root": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bootslant": [
+          0.0,
+          -303.553901,
+          94.056956
+        ],
+        "bpillar": [
+          -0.0,
+          0.03546,
+          201.766906
+        ],
+        "bpillarupper": [
+          -0.0,
+          -30.273842,
+          201.7669
+        ],
+        "bpillarwidth": [
+          -0.0,
+          29.414917,
+          201.766912
+        ],
+        "cpillarlower": [
+          0.0,
+          -209.812404,
+          201.766888
+        ],
+        "cpillarupper": [
+          -0.0,
+          -174.675616,
+          201.766895
+        ],
+        "cpillarwidth": [
+          -0.0,
+          -139.630774,
+          201.766878
+        ],
+        "dpillarupper": [
+          -0.0,
+          -335.588147,
+          201.766838
+        ],
+        "dpillarwidth": [
+          0.0,
+          -303.988918,
+          201.766845
+        ],
+        "frontangle": [
+          -0.0,
+          373.462917,
+          3.1e-05
+        ],
+        "frontbumperlower": [
+          -0.0,
+          342.282565,
+          2.8e-05
+        ],
+        "frontlength": [
+          -0.0,
+          309.009757,
+          2.7e-05
+        ],
+        "hoodlength": [
+          -0.0,
+          342.507112,
+          94.05701
+        ],
+        "hoodslant": [
+          -0.0,
+          373.781616,
+          94.057004
+        ],
+        "l_fender": [
+          179.637678,
+          133.379988,
+          1.2e-05
+        ],
+        "l_frontside": [
+          179.637683,
+          200.986043,
+          1.7e-05
+        ],
+        "l_quarter": [
+          179.637674,
+          -134.715205,
+          -1.2e-05
+        ],
+        "l_rocker": [
+          179.637685,
+          10.547232,
+          2e-06
+        ],
+        "l_wheelwellwidth": [
+          179.780061,
+          -420.474916,
+          201.766869
+        ],
+        "r_fender": [
+          -179.637674,
+          133.37999,
+          1.2e-05
+        ],
+        "r_frontside": [
+          -179.637682,
+          200.986057,
+          1.7e-05
+        ],
+        "r_quarter": [
+          -179.637679,
+          -134.715215,
+          -1.2e-05
+        ],
+        "r_rocker": [
+          -179.63768,
+          10.547232,
+          2e-06
+        ],
+        "r_wheelwellwidth": [
+          -179.780059,
+          -420.474926,
+          201.766869
+        ],
+        "rearangle": [
+          0.0,
+          -300.307766,
+          -2.5e-05
+        ],
+        "rearbumper": [
+          0.0,
+          -335.239133,
+          -2.9e-05
+        ],
+        "rearbumperlower": [
+          0.0,
+          -405.996581,
+          -3.5e-05
+        ],
+        "rearlength": [
+          0.0,
+          -369.073656,
+          -3e-05
+        ],
+        "rearside": [
+          0.0,
+          -442.781938,
+          -3.6e-05
+        ],
+        "roofheight": [
+          -0.0,
+          139.96685,
+          201.766911
+        ]
+      },
+      "source": "Automation build 25030173 native BodyVariant BoneConstraints and SkeletalMesh RefSkeleton"
+    },
+    "7FFFF7814194B723A8B7B186391EE374": {
+      "body_asset": "BodyEditors/Thumbnails/BodyEditor_60sSedan04Med_4dr/BodyEditor_60sSedan04Med_4dr_Preview.uasset",
+      "body_asset_sha256": "838909da3edba5d7ecf7f35b98d7b3edf2c8c62751b4d850b7aaad82d70d1d81",
+      "body_name": "BodyEditor_60sSedan04Med_4dr_Preview",
+      "body_uexp_sha256": "7b0ce1603652b87ad5e2a1f54c55c71b52b6468c09f35fa0e68d8ed42e2143b2",
+      "body_uid": "7FFFF7814194B723A8B7B186391EE374",
+      "mesh_asset": "BodyEditors/60sSedan04Med_4dr.uasset",
+      "mesh_asset_sha256": "fa30f7583007ddb564580e90b560ebd5d7fea7badf83e1029acda68524bdebef",
+      "mesh_uexp_sha256": "cf2b0a08ce9ee48fef35865439db9fc698c211c44ebaff3df9f98f15c9027ab6",
+      "ranges": [
+        {
+          "maximum": [
+            0.0,
+            150.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -120.0,
+            0.0
+          ],
+          "name": "front"
+        },
+        {
+          "maximum": [
+            0.0,
+            100.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -70.0,
+            0.0
+          ],
+          "name": "rear"
+        }
+      ],
+      "rest_positions": {
+        "a_pillar": [
+          0.003871,
+          119.999981,
+          89.999992
+        ],
+        "a_pillar_upper": [
+          0.001927,
+          59.99999,
+          139.999992
+        ],
+        "b_pillar_4dr": [
+          -0.000985,
+          -29.999998,
+          139.99998
+        ],
+        "bone-root": [
+          -0.0,
+          -0.0,
+          -19.999998
+        ],
+        "boot_indent": [
+          -55.009854,
+          -300.000017,
+          29.99962
+        ],
+        "c_pillar": [
+          -0.003249,
+          -100.0,
+          140.000004
+        ],
+        "c_pillarlower": [
+          -0.004863,
+          -150.000012,
+          100.000007
+        ],
+        "front": [
+          0.0097,
+          300.0,
+          50.000001
+        ],
+        "nose_inner": [
+          0.009374,
+          289.999986,
+          39.999998
+        ],
+        "nose_outer": [
+          -54.991301,
+          279.999978,
+          29.99962
+        ],
+        "rear": [
+          -0.009065,
+          -279.999995,
+          59.999997
+        ],
+        "wheelarch_front": [
+          -109.994705,
+          170.00301,
+          10.000005
+        ],
+        "wheelarch_front-opposite": [
+          110.0053,
+          169.99694,
+          10.000001
+        ],
+        "wheelarch_rear": [
+          -110.00455,
+          -119.996988,
+          10.000002
+        ],
+        "wheelarch_rear-opposite": [
+          109.995443,
+          -120.003058,
+          10.000001
+        ]
+      },
+      "source": "Automation build 25030173 native BodyVariant BoneConstraints and SkeletalMesh RefSkeleton"
+    },
+    "92F9E9144B31A29DBD7843A84ED01404": {
+      "body_asset": "BodyEditors/uk_chaperone_68_st_24_bvpd.uasset",
+      "body_asset_sha256": "45f549fb98ccdc07489f787c7231fcbc9785a5fa45f71213557f5ae6a14506e2",
+      "body_name": "uk_chaperone_68_st_24_bvpd",
+      "body_uexp_sha256": "7531a3510d3841bc1b7fa56b9c075f7abb79a37f415e0c9c07ec952f61a6c04a",
+      "body_uid": "92F9E9144B31A29DBD7843A84ED01404",
+      "mesh_asset": "BodyEditors/uk_chaperone_68_st_24.uasset",
+      "mesh_asset_sha256": "d5c8db42656c8de074a5ca040fc0673029d5f181da91a52968fa74d5520cfe21",
+      "mesh_uexp_sha256": "7f7ff3b4652834132aaf1f6c35d6bec85a74833ab01a11bd510db5d4a58afdb6",
+      "ranges": [
+        {
+          "maximum": [
+            0.0,
+            150.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -10.0,
+            0.0
+          ],
+          "name": "front_length"
+        },
+        {
+          "maximum": [
+            0.0,
+            50.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -150.0,
+            0.0
+          ],
+          "name": "rear_length"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            15.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            -30.0
+          ],
+          "name": "roof_height"
+        }
+      ],
+      "rest_positions": {
+        "a_pillar": [
+          0.0,
+          129.999961,
+          140.800018
+        ],
+        "a_pillar_upper": [
+          0.0,
+          109.999966,
+          160.799993
+        ],
+        "b_pillar": [
+          0.0,
+          -2e-05,
+          130.799991
+        ],
+        "b_pillar_upper": [
+          0.0,
+          -20.00002,
+          150.799977
+        ],
+        "boot_angle": [
+          0.0,
+          -199.999984,
+          70.79996
+        ],
+        "c_pillar": [
+          0.0,
+          -120.000012,
+          140.79995
+        ],
+        "c_pillar_lower": [
+          0.0,
+          -140.00001,
+          120.799967
+        ],
+        "c_pillar_upper": [
+          0.0,
+          -100.000013,
+          160.79995
+        ],
+        "d_pillar": [
+          0.0,
+          -199.999996,
+          130.79995
+        ],
+        "d_pillar_upper": [
+          0.0,
+          -179.999998,
+          150.799945
+        ],
+        "fender_height": [
+          0.0,
+          209.999978,
+          107.500044
+        ],
+        "front_bumper": [
+          0.0,
+          190.000024,
+          40.800034
+        ],
+        "front_bumper_lip": [
+          0.0,
+          189.999987,
+          -9.199953
+        ],
+        "front_bumper_lower": [
+          0.0,
+          210.000045,
+          10.800039
+        ],
+        "front_length": [
+          0.0,
+          210.000059,
+          60.800051
+        ],
+        "hood_angle": [
+          0.0,
+          189.999967,
+          87.500034
+        ],
+        "l_a_pillar_lower": [
+          -100.0,
+          109.999974,
+          120.800018
+        ],
+        "l_fender": [
+          -100.0,
+          130.000011,
+          10.800035
+        ],
+        "l_fenderlip_1": [
+          -100.0,
+          150.000029,
+          -9.199961
+        ],
+        "l_front_side": [
+          -100.0,
+          170.000004,
+          10.800043
+        ],
+        "l_quarter": [
+          -100.0,
+          -119.999974,
+          10.799984
+        ],
+        "l_quarterlip_1": [
+          -100.0,
+          -99.999991,
+          -9.200012
+        ],
+        "l_side_1": [
+          -100.0,
+          129.999969,
+          100.800025
+        ],
+        "r_a_pillar_lower": [
+          100.0,
+          109.999974,
+          120.800018
+        ],
+        "r_fender": [
+          100.0,
+          130.000011,
+          10.800035
+        ],
+        "r_fenderlip_1": [
+          100.0,
+          150.000029,
+          -9.199961
+        ],
+        "r_front_side": [
+          100.0,
+          170.000004,
+          10.800043
+        ],
+        "r_quarter": [
+          100.0,
+          -119.999974,
+          10.799984
+        ],
+        "r_quarterlip_1": [
+          100.0,
+          -99.999991,
+          -9.200012
+        ],
+        "r_side_1": [
+          100.0,
+          129.999969,
+          100.800025
+        ],
+        "rear_bumper": [
+          0.0,
+          -200.0,
+          30.799958
+        ],
+        "rear_bumper_lip": [
+          0.0,
+          -199.999992,
+          -9.200032
+        ],
+        "rear_bumper_lower": [
+          0.0,
+          -219.999998,
+          10.799952
+        ],
+        "rear_length": [
+          0.0,
+          -219.999982,
+          50.799961
+        ],
+        "roof_height": [
+          0.0,
+          149.999971,
+          160.800001
+        ],
+        "root": [
+          0.0,
+          0.0,
+          40.800003
+        ],
+        "side_detail": [
+          0.0,
+          109.999982,
+          80.800013
+        ]
+      },
+      "source": "Automation build 25030173 native BodyVariant BoneConstraints and SkeletalMesh RefSkeleton"
+    },
+    "A72D3EC247F664E14F30838F72A58FCC": {
+      "body_asset": "BodyEditors/89_jp_convertible_5door_L_cpp.uasset",
+      "body_asset_sha256": "4459f35ae4b6217d7f00a2278093dd1894b47dca46f03285a47cf5dc85024d74",
+      "body_name": "89_jp_convertible_5door_L_cpp",
+      "body_uexp_sha256": "9eae79481f93afc8df60cf8f6aafc7788b8142f957424a4a4b5d2118d6bcfb62",
+      "body_uid": "A72D3EC247F664E14F30838F72A58FCC",
+      "mesh_asset": "BodyEditors/89_jp_convertible_5door_L.uasset",
+      "mesh_asset_sha256": "8d9731fb0a3d711f4a54cd7140572a972657f399cad2716784c1c0f2e0f54bd5",
+      "mesh_uexp_sha256": "e8c9af0244b4c2affb272cb5a9f677d60dc58d39acd7c88b3be7f83d1255761f",
+      "ranges": [
+        {
+          "maximum": [
+            0.0,
+            50.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -30.0,
+            0.0
+          ],
+          "name": "frontlength"
+        },
+        {
+          "maximum": [
+            0.0,
+            75.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -85.0,
+            0.0
+          ],
+          "name": "rearlength"
+        }
+      ],
+      "rest_positions": {
+        "apillar": [
+          -0.0,
+          57.854094,
+          201.76687
+        ],
+        "apillarupper": [
+          -0.0,
+          84.982285,
+          201.766876
+        ],
+        "bedheight": [
+          0.0,
+          -383.227389,
+          201.766876
+        ],
+        "bone-root": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bootheight": [
+          0.0,
+          -335.461597,
+          94.056944
+        ],
+        "bootslant": [
+          -0.0,
+          -303.553901,
+          94.056956
+        ],
+        "bpillar": [
+          -0.0,
+          0.03546,
+          201.766906
+        ],
+        "bpillarupper": [
+          -0.0,
+          -30.273842,
+          201.7669
+        ],
+        "bpillarwidth": [
+          -0.0,
+          29.414917,
+          201.766912
+        ],
+        "cpillarlower": [
+          0.0,
+          -209.812404,
+          201.766888
+        ],
+        "cpillarupper": [
+          0.0,
+          -174.675616,
+          201.766895
+        ],
+        "cpillarwidth": [
+          0.0,
+          -139.630774,
+          201.766878
+        ],
+        "dpillarupper": [
+          0.0,
+          -335.588147,
+          201.766838
+        ],
+        "dpillarwidth": [
+          0.0,
+          -303.988918,
+          201.766845
+        ],
+        "frontbumper": [
+          -0.0,
+          373.462917,
+          3.1e-05
+        ],
+        "frontbumperdetail": [
+          -0.0,
+          403.565093,
+          3.4e-05
+        ],
+        "frontbumperdetail2": [
+          -0.0,
+          433.28897,
+          3.7e-05
+        ],
+        "frontbumperlower": [
+          -0.0,
+          342.282565,
+          2.8e-05
+        ],
+        "frontlength": [
+          -0.0,
+          309.009757,
+          2.7e-05
+        ],
+        "hooddetail1": [
+          -0.0,
+          403.224183,
+          94.057016
+        ],
+        "hoodslant": [
+          -0.0,
+          373.781616,
+          94.057004
+        ],
+        "l_fender": [
+          179.637678,
+          133.379988,
+          1.2e-05
+        ],
+        "l_frontside": [
+          179.637683,
+          200.986043,
+          1.7e-05
+        ],
+        "l_quarter": [
+          179.637674,
+          -134.715205,
+          -1.2e-05
+        ],
+        "l_rearangle": [
+          179.637686,
+          -335.240535,
+          -2.9e-05
+        ],
+        "l_rearside": [
+          179.637682,
+          -300.315939,
+          -2.5e-05
+        ],
+        "l_rocker1": [
+          179.637675,
+          -30.046894,
+          -3e-06
+        ],
+        "l_rocker2": [
+          179.637682,
+          -0.044476,
+          -0.0
+        ],
+        "l_rocker3": [
+          179.637677,
+          28.758746,
+          3e-06
+        ],
+        "l_wheelwellwidth": [
+          179.780061,
+          -420.474916,
+          201.766869
+        ],
+        "r_fender": [
+          -179.637674,
+          133.37999,
+          1.2e-05
+        ],
+        "r_frontside": [
+          -179.637682,
+          200.986057,
+          1.7e-05
+        ],
+        "r_quarter": [
+          -179.637679,
+          -134.715215,
+          -1.2e-05
+        ],
+        "r_rearangle": [
+          -179.637679,
+          -335.240545,
+          -2.9e-05
+        ],
+        "r_rearside": [
+          -179.637683,
+          -300.315949,
+          -2.5e-05
+        ],
+        "r_rocker1": [
+          -179.637678,
+          -30.046894,
+          -3e-06
+        ],
+        "r_rocker2": [
+          -179.637682,
+          -0.044476,
+          -0.0
+        ],
+        "r_rocker3": [
+          -179.637676,
+          28.758745,
+          3e-06
+        ],
+        "r_wheelwellwidth": [
+          -179.780059,
+          -420.474926,
+          201.766869
+        ],
+        "rearbumper": [
+          0.0,
+          -335.239133,
+          -2.9e-05
+        ],
+        "rearbumperdetail": [
+          -0.0,
+          -300.307766,
+          -2.5e-05
+        ],
+        "rearbumperlower": [
+          0.0,
+          -405.996581,
+          -3.5e-05
+        ],
+        "rearlength": [
+          0.0,
+          -369.073656,
+          -3e-05
+        ],
+        "roofdetail": [
+          0.0,
+          -62.309187,
+          201.766917
+        ],
+        "spoiler": [
+          0.0,
+          -276.672496,
+          201.766874
+        ]
+      },
+      "source": "Automation build 25030173 native BodyVariant BoneConstraints and SkeletalMesh RefSkeleton"
+    },
+    "C0EB548447706B18B7A824BC01BFB3A4": {
+      "body_asset": "BodyEditors/Charites_00_Hatchback_3DR_SWB_Preview.uasset",
+      "body_asset_sha256": "57519c513e17a3ba3279914d6f9eddfc0001b967f97f659549c3cd0d7b7dd532",
+      "body_name": "Charites_00_Hatchback_3DR_SWB_Preview",
+      "body_uexp_sha256": "c30fa23bd2eba1eb30f694be93ceea68aca1686a1575baab499ccee4b1a4a4e1",
+      "body_uid": "C0EB548447706B18B7A824BC01BFB3A4",
+      "mesh_asset": "BodyEditors/Charites_00_Hatchback_3DR_SWB_Mesh.uasset",
+      "mesh_asset_sha256": "72ec0ac32711c7ad936a952740d0944a0ade50f2a3a39e951efe6410960b8a63",
+      "mesh_uexp_sha256": "5731bfd35409b570a5c7e2b9e74e1feb534adb61531fb6f17b8439c5e018ff6c",
+      "ranges": [
+        {
+          "maximum": [
+            0.0,
+            100.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -100.0,
+            0.0
+          ],
+          "name": "front_length"
+        },
+        {
+          "maximum": [
+            0.0,
+            100.0,
+            0.0
+          ],
+          "minimum": [
+            0.0,
+            -100.0,
+            0.0
+          ],
+          "name": "rear_length"
+        },
+        {
+          "maximum": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "minimum": [
+            0.0,
+            0.0,
+            -100.0
+          ],
+          "name": "roof_height"
+        }
+      ],
+      "rest_positions": {
+        "a_pillar_upper": [
+          50.0,
+          62.754675,
+          160.398717
+        ],
+        "b_pillar": [
+          40.000001,
+          -28.305957,
+          151.143803
+        ],
+        "b_pillar_upper": [
+          40.000001,
+          -27.676483,
+          199.130639
+        ],
+        "bed_height": [
+          -0.0,
+          -253.000191,
+          151.452604
+        ],
+        "bone_root": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "c_pillar": [
+          20.0,
+          -108.850094,
+          157.237919
+        ],
+        "c_pillar_lower": [
+          20.0,
+          -120.936179,
+          124.647305
+        ],
+        "cabin_front": [
+          -0.0,
+          76.987451,
+          106.037823
+        ],
+        "cargo_detail": [
+          -10.0,
+          -230.754125,
+          185.763387
+        ],
+        "cargo_height": [
+          -10.0,
+          -230.754115,
+          135.062275
+        ],
+        "d_pillar": [
+          10.0,
+          -178.322059,
+          185.030892
+        ],
+        "front_bumper": [
+          -0.0,
+          246.892519,
+          6.229545
+        ],
+        "front_bumper_lower": [
+          -0.0,
+          259.658109,
+          41.408343
+        ],
+        "front_detail_1": [
+          -0.0,
+          273.343187,
+          61.98476
+        ],
+        "front_length": [
+          -0.0,
+          233.290124,
+          -8.60461
+        ],
+        "l_fender": [
+          -167.312717,
+          122.951124,
+          2.5e-05
+        ],
+        "l_fender_1": [
+          -167.312717,
+          122.951114,
+          50.000019
+        ],
+        "l_fenderheight": [
+          -167.312717,
+          141.311041,
+          24.502822
+        ],
+        "l_frontangle": [
+          -100.387621,
+          252.310405,
+          47.086553
+        ],
+        "l_frontside1": [
+          -137.568212,
+          240.052956,
+          20.051228
+        ],
+        "l_quarter": [
+          -167.312717,
+          -134.282085,
+          -2.7e-05
+        ],
+        "l_quarter_1": [
+          -167.312717,
+          -134.282096,
+          49.999967
+        ],
+        "l_quarterheight": [
+          -167.312717,
+          -120.118729,
+          25.5519
+        ],
+        "l_rearangle": [
+          -100.387621,
+          -273.854163,
+          47.086446
+        ],
+        "l_rearside1": [
+          -137.568212,
+          -258.354687,
+          17.840374
+        ],
+        "l_rockerpanel": [
+          -187.312734,
+          -1.298248,
+          -2.390182
+        ],
+        "l_sidedetail1": [
+          -187.312734,
+          24.930276,
+          59.509174
+        ],
+        "l_sidedetail2": [
+          -187.312734,
+          -58.563978,
+          64.754872
+        ],
+        "l_wheel_well_width": [
+          -90.387619,
+          -245.445295,
+          114.504776
+        ],
+        "r_fender": [
+          167.312717,
+          122.951124,
+          2.5e-05
+        ],
+        "r_fender_1": [
+          167.312717,
+          122.951114,
+          50.000019
+        ],
+        "r_fenderheight": [
+          167.312717,
+          141.311041,
+          24.502822
+        ],
+        "r_frontangle": [
+          100.387621,
+          252.310405,
+          47.086553
+        ],
+        "r_frontside1": [
+          137.568212,
+          240.052956,
+          20.051228
+        ],
+        "r_quarter": [
+          167.312717,
+          -134.282085,
+          -2.7e-05
+        ],
+        "r_quarter_1": [
+          167.312717,
+          -134.282096,
+          49.999967
+        ],
+        "r_quarterheight": [
+          167.312717,
+          -120.118729,
+          25.5519
+        ],
+        "r_rearangle": [
+          100.387621,
+          -273.854163,
+          47.086446
+        ],
+        "r_rearside1": [
+          137.568212,
+          -258.354687,
+          17.840374
+        ],
+        "r_rockerpanel": [
+          187.312734,
+          -1.298248,
+          -2.390182
+        ],
+        "r_sidedetail1": [
+          187.312734,
+          24.930276,
+          59.509174
+        ],
+        "r_sidedetail2": [
+          187.312734,
+          -58.563978,
+          64.754872
+        ],
+        "r_wheel_well_width": [
+          90.387619,
+          -245.445295,
+          114.504776
+        ],
+        "rear_bumper": [
+          -0.0,
+          -267.285201,
+          11.977402
+        ],
+        "rear_bumper_lower": [
+          -0.0,
+          -286.056161,
+          37.871024
+        ],
+        "rear_detail_1": [
+          -0.0,
+          -296.989896,
+          53.141623
+        ],
+        "rear_length": [
+          -0.0,
+          -252.214736,
+          -8.604709
+        ],
+        "roof_height": [
+          0.0,
+          26.776653,
+          151.355041
+        ]
+      },
+      "source": "Automation build 25030173 native BodyVariant BoneConstraints and SkeletalMesh RefSkeleton"
+    }
+  },
+  "source_build": "25030173"
+}

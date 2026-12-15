@@ -1,0 +1,82 @@
+[
+  {
+    "body": "ABB8573549A0B4BACE7C92A8BA43E83C",
+    "profile": "b4d1ee76f160a1a72468c436228ce49ead9759551aa5216b021cb7c21ab13efb",
+    "build": "25030173",
+    "archive_sha256": "d76984ef7ba31234a4b284f5d17be28c08a20293892724dce9006cdf18c4b15a",
+    "car_sha256": "bf350a37ea951918cd0c4cad00f2fe68c0573e9fbd52ed6a124f07f9649bc83c",
+    "dae_sha256": "514d4297f2c4e4fa3791b4766fb45bb6836552fc6800ac95ec34c7c70a814e98",
+    "shell_groups": [
+      "material_0_m_carpaint_686fd"
+    ],
+    "bone": "rear_length",
+    "dy_cm": -1.02,
+    "body_type": "EBodyType::EBT_COUPE",
+    "year": 1968.0,
+    "cm": {
+      "length": 387.007,
+      "width": 153.8274,
+      "shell_height": 113.60575,
+      "wheelbase": 238.0,
+      "hood": 104.9854,
+      "cabin": 218.4826,
+      "rear_overhang": 92.15,
+      "roof_peak": 108.777
+    },
+    "normalized": {
+      "length": 1.62607983,
+      "width": 0.64633361,
+      "shell_height": 0.47733508,
+      "wheelbase": 1.0,
+      "hood": 0.44111513,
+      "cabin": 0.91799412,
+      "rear_overhang": 0.38718487,
+      "roof_peak": 0.45704622
+    },
+    "job_id": "04b2349f-f330-48b0-b07c-4f0aa3912086"
+  },
+  {
+    "body": "ABB8573549A0B4BACE7C92A8BA43E83C",
+    "profile": "b4d1ee76f160a1a72468c436228ce49ead9759551aa5216b021cb7c21ab13efb",
+    "build": "25030173",
+    "archive_sha256": "8fe615dda62dc4606e9f7f97b95b7d40cce998230a52be82447dd8eb6b37b70d",
+    "car_sha256": "ed003cb99b9beeadb2cc2f00d8a52f0b755543f205044da17b13153eefa8bf22",
+    "dae_sha256": "5b228ddcd7d42e25f948a53e09b00463e5254143845d01daeddec352741771f2",
+    "shell_groups": [
+      "material_0_m_carpaint_66db5",
+      "material_1_m_carpaint_66db5",
+      "material_2_m_carpaint_66db5",
+      "material_3_m_carpaint_66db5",
+      "material_4_m_carpaint_66db5",
+      "material_5_m_carpaint_66db5",
+      "material_6_m_carpaint_66db5",
+      "material_7_m_carpaint_66db5",
+      "material_11_m_carpaint_66db5"
+    ],
+    "bone": "rear_length",
+    "dy_cm": 18.7,
+    "body_type": "EBodyType::EBT_COUPE",
+    "year": 1968.0,
+    "cm": {
+      "length": 384.687,
+      "width": 153.8274,
+      "shell_height": 113.60575,
+      "wheelbase": 238.0,
+      "hood": 104.9854,
+      "cabin": 218.4826,
+      "rear_overhang": 89.83,
+      "roof_peak": 108.777
+    },
+    "normalized": {
+      "length": 1.61633193,
+      "width": 0.64633361,
+      "shell_height": 0.47733508,
+      "wheelbase": 1.0,
+      "hood": 0.44111513,
+      "cabin": 0.91799412,
+      "rear_overhang": 0.37743697,
+      "roof_peak": 0.45704622
+    },
+    "job_id": "0ae6e621-99f8-4dc6-b430-e1cc1a016708"
+  }
+]
